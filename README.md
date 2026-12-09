@@ -2,6 +2,10 @@
 
 Offline asset posture review for imported lab inventories. It does not scan hosts.
 
+### Asset posture overview
+
+Six imported lab assets and their risk summary appear above the inventory table.
+
 ![Asset posture overview](docs/screenshots/01-dashboard.png)
 
 **Project-list connection:** closest to **Simple Vulnerability Scanner**, Beginner, section item **#5** and overall item **#8** in the current list. This implementation reviews imported inventory and port signals; it does not perform active vulnerability scanning or CVE matching.
@@ -56,10 +60,26 @@ Captured from the running app at 1920 × 1080.
 
 ![Asset posture overview](docs/screenshots/01-dashboard.png)
 
+### Selected device details
+
+This view ties the selected host to its address, listed ports, and linked assets.
+
 ![Selected device details](docs/screenshots/02-device-details.png)
+
+### High-risk asset filter
+
+The filter narrows the inventory to records that the local rules marked for review.
 
 ![High-risk asset filter](docs/screenshots/03-high-risk-assets.png)
 
+### Inventory import dialog
+
+The importer accepts lab inventory records without making network connections.
+
 ![Inventory import dialog](docs/screenshots/04-import-inventory.png)
+
+### Saved assessment history
+
+Previous local reviews can be reopened for comparison or CSV export.
 
 ![Saved assessment history](docs/screenshots/05-assessment-history.png)
