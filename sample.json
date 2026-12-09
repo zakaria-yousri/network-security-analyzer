@@ -1,0 +1,54 @@
+[
+  {
+    "host": "gateway",
+    "ip": "10.20.0.1",
+    "connected_to": ["legacy-plc", "fileserver", "workstation"],
+    "ports": [
+      22,
+      443
+    ]
+  },
+  {
+    "host": "legacy-plc",
+    "ip": "10.20.0.21",
+    "connected_to": ["gateway"],
+    "ports": [
+      23,
+      502
+    ]
+  },
+  {
+    "host": "fileserver",
+    "ip": "10.20.0.8",
+    "connected_to": ["gateway", "backup"],
+    "ports": [
+      445,
+      3389
+    ]
+  },
+  {
+    "host": "workstation",
+    "ip": "10.20.0.12",
+    "connected_to": ["gateway", "dns"],
+    "ports": [
+      443
+    ]
+  },
+  {
+    "host": "backup",
+    "ip": "10.20.0.25",
+    "connected_to": ["fileserver"],
+    "ports": [
+      21,
+      22
+    ]
+  },
+  {
+    "host": "dns",
+    "ip": "10.20.0.53",
+    "connected_to": ["workstation"],
+    "ports": [
+      53
+    ]
+  }
+]
